@@ -357,4 +357,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0586-customer-placing-the-largest-number-of-orders](https://github.com/gatigoyal09/Leetcode/tree/master/0586-customer-placing-the-largest-number-of-orders) |
 | [0607-sales-person](https://github.com/gatigoyal09/Leetcode/tree/master/0607-sales-person) |
 | [0610-triangle-judgement](https://github.com/gatigoyal09/Leetcode/tree/master/0610-triangle-judgement) |
+| [0619-biggest-single-number](https://github.com/gatigoyal09/Leetcode/tree/master/0619-biggest-single-number) |
 <!---LeetCode Topics End-->
